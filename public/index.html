@@ -642,7 +642,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cds-focus);outline-
       <div class="summary-panel">
         <div class="summary-panel__title">Ecosystem overview</div>
         <div class="summary-row">
-          <div class="summary-tile"><div class="label">Packages tracked</div><div class="value">7</div></div>
+          <div class="summary-tile"><div class="label">Packages tracked</div><div class="value">8</div></div>
           <div class="summary-tile"><div class="label">Total all-time</div><div class="value" id="sumAllTime"><span class="skel" style="width:60px"></span></div></div>
           <div class="summary-tile"><div class="label">Last 30 days</div><div class="value" id="sumDay"><span class="skel" style="width:60px"></span></div></div>
           <div class="summary-tile"><div class="label">Last updated</div><div class="value small" id="sumDate">fetching…</div></div>
@@ -864,6 +864,24 @@ const PACKAGES = [
         {date:"2026-07-21",v:21},{date:"2026-07-27",v:18},{date:"2026-07-28",v:16}
       ]
     }
+  },
+  {
+    pkg: "adbc-driver-ibm-db2",
+    framework: "Apache Arrow (ADBC)",
+    defn: "ADBC (Arrow Database Connectivity) driver for IBM Db2 — zero-copy columnar data exchange between Db2 and the Apache Arrow ecosystem (pandas, Polars, DuckDB).",
+    pypi: "https://pypi.org/project/adbc-driver-ibm-db2/",
+    pepy: "https://pepy.tech/projects/adbc-driver-ibm-db2?timeRange=threeMonths&category=version&includeCIDownloads=true&granularity=weekly&viewType=line&versions=Total%2C1.*",
+    version: "1.0.0",
+    license: "Apache-2.0",
+    snapshot: {
+      allTime: 515, month: 515, day: 21, perSec: "0.00024/s", asOf: "Nov 30",
+      note: "515 total · 515 last 30d · pepy.tech Nov 30",
+      weekly: [
+        {date:"2026-11-23",v:301},{date:"2026-11-24",v:80},{date:"2026-11-25",v:23},
+        {date:"2026-11-26",v:20},{date:"2026-11-27",v:24},{date:"2026-11-28",v:25},
+        {date:"2026-11-29",v:21},{date:"2026-11-30",v:21}
+      ]
+    }
   }
 ];
 
@@ -913,13 +931,6 @@ const ECOSYSTEM = [
     statusLabel: "PR Raised · Pending Review",
     desc: "IBM Db2 backend for Ibis — the portable Python dataframe library — enabling dialect-independent analytics SQL execution against Db2.",
     note: "PR raised · pending review"
-  },
-  {
-    framework: "Apache Arrow",
-    status: "review",
-    statusLabel: "Code in Review",
-    desc: "ADBC (Arrow Database Connectivity) driver for IBM Db2 — zero-copy columnar data exchange between Db2 and the Apache Arrow ecosystem.",
-    note: "Code review in progress"
   }
 ];
 
